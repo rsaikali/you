@@ -1,6 +1,3 @@
-# Added by code-review-graph
-.code-review-graph/
-
 # Secrets — never commit
 .env
 
