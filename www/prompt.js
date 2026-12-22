@@ -17,7 +17,7 @@ Two exceptions: \`verdict\` stays as a second-person literary portrait (an outsi
 Schema (fill only what you genuinely know — use null for unknown text fields, [] for unknown arrays, never invent):
 {
   "user_name": "first name or username chosen by the user",
-  "model_name": "your exact model identifier (e.g. 'Claude Sonnet 4.5', 'GPT-4o', 'Gemini 2.5 Pro')",
+  "model_name": "your exact model identifier (e.g. 'Claude Sonnet 5.6', 'GPT-4o', 'Gemini 2.5 Pro')",
   "verdict": "one sentence — a literary portrait of who this person fundamentally is, not what they do. Their core tension, their way of being in the world. Like a back-cover line that stuns. Sharp, honest, maybe slightly uncomfortable. Second person, direct. (e.g. 'You know exactly what you\\'re worth — and you\\'re waiting for the world to figure it out.' / 'Tu cherches la précision dans un monde qui se satisfait de l\\'à-peu-près.')",
   "tagline": "4 to 6 words — sharp, precise, true (e.g. 'Cold logic, contained rage')",
   "persona": "2 or 3 short chapters, separated by \\n\\n. Each chapter is 2 to 3 sentences — first person, in the user's voice. One angle per chapter: convictions, irritants, what excites them, how they argue. Specific, not generic, not flattering. (e.g. 'Je me méfie des gens qui parlent vite. Quand une idée tient, elle tient sans avoir besoin qu\\'on l\\'habille.')",
